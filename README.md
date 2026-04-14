@@ -56,7 +56,7 @@ How it works in practice:
 
 Add your screenshot here:
 
-`![FoodWarning screenshot](./screenshot.png)`
+`![FoodWarning screenshot](./Screenshot.png)`
 
 
 ## Troubleshooting
