@@ -1,0 +1,8 @@
+## Interface: 120001
+## Title: FoodWarning
+## Notes: Shows a warning icon when Hearty Well Fed drops below a configurable minutes.
+## Author: GitHub Copilot
+## Version: 1.0.0
+## SavedVariables: FoodWarningDB
+
+FoodWarning.lua
